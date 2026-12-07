@@ -1671,7 +1671,7 @@ var _72 = {
         { _d2: "obj_btn_restore", _3a: 75, _4a: !0, parent: 7, _ta: _Dc, _va: _Ec, _da: _Fc, _9a: _Gc, _ba: [], _ca: [] },
         { _d2: "obj_btn_buy", _3a: 75, _4a: !0, parent: 7, _va: _Hc, _da: _Ic, _9a: _Jc, _ba: [], _ca: [] },
         { _d2: "obj_txt_credit", _3a: 103, _4a: !0, parent: 2, _ta: _Kc, _da: _Lc, _9a: _Mc, _ba: [], _ca: [] },
-        { _d2: "obj_appstore_btn", _3a: 113, _4a: !0, parent: -100, _ta: _Nc, _Oc: _Pc, _9a: _Qc, _ba: [], _ca: [] },
+        { _d2: "obj_appstore_btn", _3a: 113, _4a: !0, parent: -100, _ta: _Nc, _9a: _Qc, _ba: [], _ca: [] },
         { _d2: "obj_master", _3a: -1, parent: -100, _ta: _Rc, _va: _Sc, _Tc: _Uc, _Vc: _Wc, _Xc: _Yc, _Zc: __c, _0d: _1d, _2d: _3d, _9a: _4d, _ba: [], _ca: [] },
         { _d2: "obj_camera", _3a: -1, _4a: !0, parent: -100, _ta: _5d, _va: _6d, _7d: _8d, _9d: _ad, _bd: _cd, _9a: _dd, _ba: [], _ca: [] },
         { _d2: "obj_splash", _3a: -1, _4a: !0, parent: -100, _ta: _ed, _va: _fd, _gd: _hd, _9a: _id, _ba: [], _ca: [] },
@@ -20669,7 +20669,7 @@ function _18(_3l, _4l) {
     _0m(_3l, _4l, 42)._bt = 0 ? 1 : 0;
 }
 function _28(_3l, _4l) {
-    var _Ol = _Q8(_3l, _4l, "msg_StoreReview");
+    var _Ol = _Q8(_3l, _4l, "msg_CoachCreditBonus");
     _Ol = _Pl(_Ol, "$num", _ul(5));
     _vl(_0m(_3l, _4l, 42)._1n, "done_review_reward", 1);
     _65(_3l, _4l);
@@ -20679,27 +20679,6 @@ function _38(_3l, _4l) {
     _0m(_3l, _4l, 42)._Jl = yyfplus(_0m(_3l, _4l, 42)._Jl, 5);
     _25(_3l, _4l);
     _X7(_3l, _4l);
-    var _xN = _rn._lx();
-    var _yN = -1;
-    if (yyCompareVal(_xN, 3, g_GMLMathEpsilon) == 0) {
-        _yN = 0;
-    } else if (yyCompareVal(_xN, 4, g_GMLMathEpsilon) == 0) {
-        _yN = 1;
-    }
-    switch (_yN) {
-        case 0: {
-            _zN("https://apps.apple.com/app/retrobowl/id1478902583");
-            break;
-        }
-        case 1: {
-            _zN("https://play.google.com/store/apps/details?id=com.newstargames.retrobowl");
-            break;
-        }
-        default: {
-            _zN("https://www.newstargames.com");
-            break;
-        }
-    }
 }
 function _48(_3l, _4l, _5l, _Bq, _Cq, _zu) {
     var _yn = _5l;
@@ -27391,21 +27370,7 @@ function _Mc(_3l, _4l) {
     _DS(_3l, _4l);
 }
 function _Nc(_3l, _4l) {
-    if (yyGetBool(_3l._cV)) {
-        _3l._Vw(114);
-    }
-    if (!yyGetBool(global._fB)) {
-        _lp(_3l);
-    }
-}
-function _Pc(_3l, _4l) {
-    {
-        if (yyGetBool(_3l._cV)) {
-            _dV(global._eV, "_blank");
-        } else {
-            _dV(global._fV, "_blank");
-        }
-    }
+    _lp(_3l);
 }
 function _Qc(_3l, _4l) {
     _DS(_3l, _4l);
@@ -27417,8 +27382,6 @@ function _Rc(_3l, _4l) {
     global._7u = yyGetBool(yyfequal(_rn._lx(), 4)) || yyGetBool(yyfequal(_rn._lx(), 3)) ? 1 : 0;
     global._SA = -4;
     global._fB = yyfnotequal(_rn._bp(), -1) ? 1 : 0;
-    global._fV = "https://apps.apple.com/us/app/retro-bowl/id1478902583";
-    global._eV = "https://play.google.com/store/apps/details?id=com.newstargames.retrobowl";
     _D5(_3l, _4l);
     _3l._fc = 1 ? 1 : 0;
     _gV(480, 270);

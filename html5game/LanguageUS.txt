@@ -800,7 +800,7 @@ msg_PurchaseUnlock	To continue playing you must purchase the full version for $p
 msg_StoreConnect_Unlock	To continue playing you must unlock the full version.##Please make sure you are connected to the internet to make a purchase.
 msg_PurchaseCredits	Would you like to purchase $num coaching credits for $price?
 msg_StoreConnect	The store is unavailable. Please make sure you have an internet connection.
-msg_StoreReview	Would you like to rate and review the original game on the store for $num coach credits?
+msg_CoachCreditBonus	Claim $num coach credits?
 ui_Store	Store
 btn_FreeAgents	Free#Agents
 btn_BuyCredits	Buy#Credits
@@ -864,8 +864,6 @@ ui_ChooseFace	Choose Face
 msg_ChooseFace	Choose your own profile image!
 ui_Uniforms	Uniforms
 btn_Uniforms	Change#Uniforms
-msg_TickerTwitter	Follow the original game on Twitter
-msg_TickerReddit	Find the original game on Reddit
 msg_NextGame	Next game: $teamname1 at $teamname2
 ui_VisitKong	Visit Kongregate.com
 ui_min1	1 Min
