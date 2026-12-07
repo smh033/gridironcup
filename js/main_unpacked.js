@@ -838,7 +838,7 @@ var _72 = {
         "s_count_achievement",
         "s_get_achievement_percentage",
         "s_complete_achievement",
-        "s_sort_retrobowl_list",
+        "s_sort_gridironcup_list",
         "btn_click_FacilityStadium",
         "btn_click_FacilityTraining",
         "btn_click_FacilityStaff",
@@ -990,7 +990,7 @@ var _72 = {
         "s_save_options",
         "s_load_strings",
         "s_load_teams",
-        "s_load_retrobowl_hof",
+        "s_load_gridironcup_hof",
         "s_load_achievements",
         "s_load_schedule",
         "s_split_string",
@@ -1664,7 +1664,7 @@ var _72 = {
         { _d2: "obj_info", _3a: 110, _4a: !0, parent: -100, _da: _cc, _7a: _dc, _9a: _ec, _ba: [], _ca: [] },
         { _d2: "obj_notification", _3a: -1, _4a: !0, _fc: !0, parent: 6, _ta: _gc, _va: _hc, _da: _ic, _7a: _jc, _9a: _kc, _ba: [], _ca: [] },
         { _d2: "obj_achievements", _3a: 96, _4a: !0, parent: 11, _ta: _lc, _da: _mc, _7a: _nc, _7b: _oc, _9a: _pc, _ba: [], _ca: [] },
-        { _d2: "obj_hof_retrobowls", _3a: 96, _4a: !0, parent: 11, _ta: _qc, _Ta: _rc, _7a: _sc, _9a: _tc, _ba: [], _ca: [] },
+        { _d2: "obj_hof_gridironcups", _3a: 96, _4a: !0, parent: 11, _ta: _qc, _Ta: _rc, _7a: _sc, _9a: _tc, _ba: [], _ca: [] },
         { _d2: "obj_history", _3a: 96, _4a: !0, parent: 11, _ta: _uc, _da: _vc, _7a: _wc, _7b: _xc, _9a: _yc, _ba: [], _ca: [] },
         { _d2: "obj_credits", _3a: -1, _4a: !0, parent: 3, _9a: _zc, _ba: [], _ca: [] },
         { _d2: "obj_btn_store", _3a: 77, _4a: !0, parent: 8, _ta: _Ac, _da: _Bc, _9a: _Cc, _ba: [], _ca: [] },
@@ -3371,7 +3371,7 @@ var _72 = {
         { x: 802, y: 1977, _Z9: 1, __9: 1, _9k: 0, _ak: 0, _bk: 1, _ck: 1, _dk: 41, _ek: 9, _fk: 0 },
         { x: 802, y: 1977, _Z9: 1, __9: 1, _9k: 0, _ak: 0, _bk: 1, _ck: 1, _dk: 41, _ek: 9, _fk: 0 },
     ],
-    _gk: ["RetroBowl_texture_0.png"],
+    _gk: ["GridironCup_texture_0.png"],
     _hk: [{ MipsToGenerate: 0 }],
     _ik: [
         {
@@ -3648,7 +3648,7 @@ function _J2(_3l, _4l, _5l) {
     _vl(_gl, "achieved", yyfplus(_sl(_rl), 1));
 }
 function _K2(_3l, _4l, _5l) {
-    _A9(_3l, _4l, "s_sort_retrobowl_list");
+    _A9(_3l, _4l, "s_sort_gridironcup_list");
     var _wl = _5l;
     var _xl = _yl();
     while (yyfgreater(_el(_wl), 0)) {
@@ -8412,6 +8412,10 @@ function _35(_3l, _4l, _5l) {
                     {
                         var _Zt = _Dq();
                         __t(_Zt, _Vt("savegame", yyfplus("achievements_", _sl(_ul(_Ht))), ""));
+                        var savedTag = _il(_Zt, "tag");
+                        var savedDescription = _il(_Zt, "description");
+                        if (typeof savedTag === "string") _vl(_Zt, "tag", savedTag.replace("RETROBOWL", "GRIDIRONCUP"));
+                        if (typeof savedDescription === "string") _vl(_Zt, "description", savedDescription.replace(/Retro Bowl/g, "Gridiron Cup"));
                         _Cl(_Tt._fl, _Zt);
                     }
                 }
@@ -8671,9 +8675,9 @@ function _85(_3l, _4l) {
     return _xn;
 }
 function _95(_3l, _4l) {
-    _A9(_3l, _4l, "s_load_retrobowl_hof");
+    _A9(_3l, _4l, "s_load_gridironcup_hof");
     var _xn = _yl();
-    var _pr = _qr("RetroBowlHOF.txt");
+    var _pr = _qr("GridironCupHOF.txt");
     var _yn = 0;
     var _mu = _c5(_3l, _4l, _tr(_pr));
     _ur(_pr);
@@ -10918,7 +10922,7 @@ function _L5(_3l, _4l) {
                             case 0: {
                                 _A9(_Ey, _3l, "Get store details: android");
                                 _Iy = _Hx(global._ux[_Tn(_dl, global._ux)][~~0]);
-                                _Iy = _Pl(_Iy, " (Retro Bowl)", "");
+                                _Iy = _Pl(_Pl(_Iy, " (Retro Bowl)", ""), " (Gridiron Cup)", "");
                                 _Jy = _Hx(global._ux[_Tn(_dl, global._ux)][~~0]);
                                 _Ky = _Hx(global._ux[_Tn(_dl, global._ux)][~~0]);
                                 break;
@@ -15931,16 +15935,16 @@ function _O6(_3l, _4l, _5l) {
                                 _aG._as = yyfplus(_aG._as, 8);
                                 _A9(_aG, _3l, yyfplus("Won the superbowl! My rating is now ", _sl(_ul(_aG._as))));
                                 _g6(_aG, _3l, 5);
-                                _J2(_aG, _3l, "ACH_WIN_RETROBOWL1");
-                                var _rl = _H2(_aG, _3l, "ACH_WIN_RETROBOWL1");
+                                _J2(_aG, _3l, "ACH_WIN_GRIDIRONCUP1");
+                                var _rl = _H2(_aG, _3l, "ACH_WIN_GRIDIRONCUP1");
                                 if (yyfequal(_rl, 3)) {
-                                    _J2(_aG, _3l, "ACH_WIN_RETROBOWL3");
+                                    _J2(_aG, _3l, "ACH_WIN_GRIDIRONCUP3");
                                 }
                                 if (yyfequal(_rl, 5)) {
-                                    _J2(_aG, _3l, "ACH_WIN_RETROBOWL5");
+                                    _J2(_aG, _3l, "ACH_WIN_GRIDIRONCUP5");
                                 }
                                 if (yyfequal(_rl, 10)) {
-                                    _J2(_aG, _3l, "ACH_WIN_RETROBOWL10");
+                                    _J2(_aG, _3l, "ACH_WIN_GRIDIRONCUP10");
                                 }
                                 break;
                             }
@@ -15949,7 +15953,7 @@ function _O6(_3l, _4l, _5l) {
                     }
                 }
                 _aG._as = _cm(_aG._as, 1, 20);
-                if (yyfgreater(_H2(_aG, _3l, "ACH_WIN_RETROBOWL1"), 0)) {
+                if (yyfgreater(_H2(_aG, _3l, "ACH_WIN_GRIDIRONCUP1"), 0)) {
                     _aG._wt = _cm(_aG._wt, -5, 10);
                 } else {
                     _aG._wt = _cm(_aG._wt, 2, 10);
@@ -27149,8 +27153,8 @@ function _pc(_3l, _4l) {
 }
 function _qc(_3l, _4l) {
     _3l._7V = _95(_3l, _4l);
-    var _rl = _H2(_3l, _4l, "ACH_WIN_RETROBOWL1");
-    _A9(_3l, _4l, yyfplus("ACH_RETROBOWL1 = ", _sl(_ul(_rl))));
+    var _rl = _H2(_3l, _4l, "ACH_WIN_GRIDIRONCUP1");
+    _A9(_3l, _4l, yyfplus("ACH_GRIDIRONCUP1 = ", _sl(_ul(_rl))));
     var _Zt = _Dq();
     _vl(_Zt, "count", _rl);
     _vl(_Zt, "name", yyfplus(yyfplus(yyfplus("you_", _sl(_wr(_0m(_3l, _4l, 42)._lm, 1, 1))), "."), _sl(_0m(_3l, _4l, 42)._nm)));
@@ -32595,7 +32599,7 @@ function _Gf(_3l, _4l) {
 }
 function _Uf(_3l, _4l) {
     _3l._1r = 128;
-    _3l._mm = _Q8(_3l, _3l, "ui_RetroBowl");
+    _3l._mm = _Q8(_3l, _3l, "ui_GridironCup");
 }
 function _cg(_3l, _4l) {
     _Q_(_R_(_MW("Background")), global._Ll);
@@ -32966,7 +32970,7 @@ function _Th(_3l, _4l) {
     _3l._Pq = _Q8(_3l, _3l, "ui_Achievements");
 }
 function _Uh(_3l, _4l) {
-    _3l._Pq = _Q8(_3l, _3l, "ui_RetroBowls");
+    _3l._Pq = _Q8(_3l, _3l, "ui_GridironCups");
 }
 function _Vh(_3l, _4l) {
     _3l._Pq = _Q8(_3l, _3l, "ui_History");
