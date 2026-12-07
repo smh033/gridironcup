@@ -1,5 +1,4 @@
-msg_Update	Thank you for updating Gridiron Cup!##17 game schedules will kick in when you start a new season and you can now change the height of a pass by tapping the screen with a second finger whilst aiming.##I hope you like it! - Simon
-ui_NewStarGames	New Star Games
+msg_Update	Thank you for updating Gridiron Cup!##17 game schedules will kick in when you start a new season and you can now change the height of a pass by tapping the screen with a second finger whilst aiming.
 ui_Back	Back
 ui_Home	Home
 ui_Dilemma	Dilemma
@@ -660,7 +659,7 @@ injurytype_9	Calf
 injurytype_10	Ankle
 injurytype_11	Foot
 ui_SkipTutorial	Skip Tutorial
-ui_Credits	Design & Code by Simon Read      ***      Art by  Savage @pixelnfl      ***      Music by Heatley Bros      ***      Special thanks to John Holden, @MrSpecialK_, Will Thompson and Five Aces      ***      Also a huge thank you to all the league organizers and players!
+ui_Credits	Art by  Savage @pixelnfl      ***      Music by Heatley Bros      ***      Special thanks to John Holden, @MrSpecialK_, Will Thompson and Five Aces      ***      Also a huge thank you to all the league organizers and players!
 match_TooLow	Too Low
 match_Doink	Doink
 ui_WeatherFX	Weather FX
